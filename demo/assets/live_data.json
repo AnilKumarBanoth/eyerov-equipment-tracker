@@ -1,0 +1,70 @@
+{
+  "health": {
+    "status": "ok",
+    "service": "eyerov-equipment-tracker-api",
+    "database": {
+      "client": "sqlite",
+      "status": "connected",
+      "latencyMs": 3.7
+    },
+    "websocket": {
+      "clients": 1
+    },
+    "uptimeSeconds": 1553,
+    "timestamp": "2026-12-20T15:53:49.170Z"
+  },
+  "initial_count": 12,
+  "initial_summary": {
+    "total": 12,
+    "AVAILABLE": 5,
+    "DEPLOYED": 4,
+    "MAINTENANCE": 2,
+    "OFFLINE": 1
+  },
+  "unauth_post": {
+    "status": 401,
+    "body": {
+      "error": "Authentication required. Please sign in to perform this action."
+    }
+  },
+  "ws_events": [
+    {
+      "event": "equipment:updated",
+      "data": {
+        "id": "65d0f7b8-09e9-4981-bf0d-e924f60d9ab0",
+        "name": "EyeROV TUNA-05",
+        "type": "ROV",
+        "status": "DEPLOYED",
+        "serial_number": "ER-TUNA-2026-005",
+        "notes": "Depth rating 150m; 48V Li-Ion bay tested \u2014 cleared for harbor inspection.",
+        "created_at": "2026-12-20T15:54:15.013Z",
+        "updated_at": "2026-12-20T15:54:37.842Z"
+      },
+      "previousStatus": "AVAILABLE",
+      "actor": {
+        "id": "540533bb-00a6-4e0e-a658-0d24abf2bd48",
+        "name": "Arjun Nair",
+        "email": "operator@eyerov.local"
+      },
+      "originClientId": "58d16f8d-3750-4d58-a7de-511a3ea32265",
+      "timestamp": "2026-12-20T15:54:37.851Z"
+    },
+    {
+      "event": "equipment:deleted",
+      "data": {
+        "id": "65d0f7b8-09e9-4981-bf0d-e924f60d9ab0",
+        "name": "EyeROV TUNA-05",
+        "type": "ROV",
+        "status": "DEPLOYED"
+      },
+      "actor": {
+        "id": "540533bb-00a6-4e0e-a658-0d24abf2bd48",
+        "name": "Arjun Nair",
+        "email": "operator@eyerov.local"
+      },
+      "originClientId": "58d16f8d-3750-4d58-a7de-511a3ea32265",
+      "timestamp": "2026-12-20T15:54:43.782Z"
+    }
+  ],
+  "demo_email": "operator@eyerov.local"
+}

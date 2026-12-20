@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:06,800
+EyeROV Equipment Tracker — real-time fleet console for ROVs, tethers, sonar & batteries.
+
+2
+00:00:06,800 --> 00:00:13,500
+React 19 + TypeScript UI connects to Fastify 5, Zod validation, JWT auth & WebSockets (/ws).
+
+3
+00:00:13,500 --> 00:00:20,000
+PostgreSQL 16 stores persistent state, with zero-config SQLite mode for local runs.
+
+4
+00:00:20,000 --> 00:00:26,800
+Start with one command via Docker Compose (.env.example) or locally with npm run dev.
+
+5
+00:00:26,800 --> 00:00:33,600
+Idempotent migrations auto-seed 12 EyeROV assets and the non-production demo operator.
+
+6
+00:00:33,600 --> 00:00:40,000
+GET /api/health verifies database connectivity, latency, and live WebSocket clients.
+
+7
+00:00:40,000 --> 00:00:46,800
+Read-only live view works immediately; write endpoints return 401 without a valid JWT.
+
+8
+00:00:46,800 --> 00:00:53,400
+Click Operator Sign In and use Quick Fill for operator@eyerov.local (demo account).
+
+9
+00:00:53,400 --> 00:01:00,000
+Salted scrypt hashing + HS256 JWT unlock full create, edit, status, and delete control.
+
+10
+00:01:00,000 --> 00:01:09,500
+Add 'EyeROV TUNA-05' (ROV · AVAILABLE) with serial ER-TUNA-2026-005 & depth/battery notes.
+
+11
+00:01:09,500 --> 00:01:20,500
+Search across names, serials & notes; filter by type/status; toggle Table or Cards view.
+
+12
+00:01:20,500 --> 00:01:30,000
+Edit any asset via the Zod-validated modal — changes save to SQL and broadcast live.
+
+13
+00:01:30,000 --> 00:01:39,000
+Two live tabs connected — both show 'Live Sync Connected' with 2 active clients.
+
+14
+00:01:39,000 --> 00:01:49,000
+Tab A clicks 1-click DEPL button: EyeROV TUNA-05 transitions AVAILABLE → DEPLOYED.
+
+15
+00:01:49,000 --> 00:02:00,000
+Tab B flashes cyan, updates KPI counters & pops a LIVE toast via /ws — zero refresh.
+
+16
+00:02:00,000 --> 00:02:06,800
+Delete uses a confirmation modal and broadcasts equipment:deleted to every tab.
+
+17
+00:02:06,800 --> 00:02:13,600
+Roadmap note: CSV manifest export & persistent Live Ops Log are optional future additions.
+
+18
+00:02:13,600 --> 00:02:20,000
+Launch with `docker compose up --build` or `npm run dev`. Thanks for watching!
